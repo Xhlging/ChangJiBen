@@ -1,0 +1,13 @@
+*.exe
+*.bak
+*.zip
+*.log
+.env*
+api.json
+node_modules/
+**/benchmark/
+**/升级前备份/
+*.场记.json
+
+*.docx
+

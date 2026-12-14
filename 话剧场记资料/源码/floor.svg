@@ -1,0 +1,23 @@
+<svg id="floor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" preserveAspectRatio="none">
+<defs>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse" y="10"><path d="M0 40V0H40" stroke="#bdd9ca" stroke-opacity=".135" fill="none" stroke-width="1.2"/></pattern>
+ <pattern id="wing" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(37)"><path d="M0 0V9" stroke="#b6cbbd" stroke-opacity=".16" stroke-width="2"/></pattern>
+ <radialGradient id="shine" cx="50%" cy="38%" r="72%"><stop stop-color="#304744"/><stop offset="1" stop-color="#243a38"/></radialGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#243937"/><stop offset="1" stop-color="#192c2c"/></linearGradient>
+</defs>
+<g fill="#97ada5" font-size="14" letter-spacing="4">
+<text x="480" y="39">后舞台</text>
+<text x="480" y="515">观众席</text>
+<path d="M341 506h79m120 0h79" fill="none" stroke="#728e81"/>
+<path d="M96 70H864V435Q480 485 96 435Z" fill="url(#shine)"/>
+<path d="M96 70H864V435Q480 485 96 435Z" fill="url(#grid)"/>
+<path d="M96 70H864M96 70V204M864 70V204M96 308V435Q480 485 864 435V308" stroke="#99afa6" fill="none" stroke-width="2"/>
+<path d="M96 205V306M864 205V306" stroke="#a8b9ad" stroke-dasharray="4 7" fill="none"/>
+<path d="M63 70h32V205H63zM63 308h32V435H63zM865 70h32V205H865zM865 308h32V435H865z" fill="url(#wing)"/>
+<path d="M92 216h-4v80h4m776-80h4v80h-4" stroke="#8ea099" fill="none"/>
+<path d="M100 446Q480 496 860 446" fill="none" stroke="#586f67" stroke-width="1.4"/>
+<path d="M480 70V458 M98 250H862" stroke="#b6cfbf" stroke-opacity=".26" stroke-dasharray="6 8"/>
+<path d="M469 250h22m-11 -11v22 M474 71l6 8 6-8 M474 459l6-8 6 8" stroke="#b6cfbf" stroke-opacity=".55" fill="none" stroke-width="1.6"/>
+<g letter-spacing="1.6" font-size="14" fill="#adbfba"><text x="52" y="261">侧幕</text><text x="908" y="261">侧幕</text></g></g>
+<g id="calibration" pointer-events="none"></g><g id="props"></g><g id="trails"></g><g id="people"></g><g id="upper"></g><g id="overlays"></g>
+</svg>

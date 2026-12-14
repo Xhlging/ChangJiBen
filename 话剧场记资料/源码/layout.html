@@ -1,0 +1,66 @@
+<header>
+<div class="brand">%logo%场记本</div><span class="divider"></span>
+<button class="title" id="project" title="项目、原文与操作说明"><span id="bookTitle">场记本</span> {{ChevronDown}}</button><span class="sample" id="sample" hidden>示例剧本</span>
+<span class="space"></span>
+<button class="row quiet save" id="save" title="本机项目与保存说明"></button>
+<button class="ai-entry" id="ai">{{Sparkles}} AI 整理</button>
+<button class="outline" id="open">{{FolderOpen}} 打开场记</button>
+<button class="outline" id="export">{{Download}} 导出场记</button>
+<div class="split"><button class="green" id="import" title="导入 Word 或纯文本台本">{{FileUp}} 导入剧本</button><button id="moreImport" aria-label="粘贴台本或新建" class="green">{{ChevronDown}}</button></div>
+</header>
+<main>
+<section class="script" id="scriptPanel">
+<div class="bar">
+<button class="picker" id="scenes" title="切换幕场">{{BookOpen}} <span id="heading"></span> {{ChevronDown}}</button>
+<span class="space"></span>
+<button class="mini" id="search" title="搜索台本">{{Search}}</button>
+<button class="mini" id="filter" title="查看走位与场记">{{ListFilter}}</button>
+<button class="mini" id="lineEdit" title="编辑、拆分或添加台词">{{SquarePen}}</button>
+</div>
+<div id="filterstrip" hidden></div>
+<div class="reading" id="lines" aria-label="台本"></div>
+<details id="sequence"><summary id="actionCount"></summary><div id="actionList"></div></details>
+<div class="nav">
+<button class="outline" id="prev" title="上一句 ↑">{{ChevronUp}} 上一句</button><span class="quiet" id="count"></span><button class="green" id="next" title="下一句 ↓">下一句 {{ChevronDown}}</button>
+</div>
+</section>
+<div id="splitter" role="separator" tabindex="0" aria-label="调整台本宽度" aria-controls="scriptPanel" aria-orientation="vertical" title="拖动调整台本宽度 · 双击复原"></div>
+<section class="desk">
+<div id="focusLine" hidden><button class="mini" id="focusPrev" title="上一句">{{ChevronUp}}</button><span id="focusText"></span><button class="mini" id="focusNext" title="下一句">{{ChevronDown}}</button></div>
+<div class="bar">
+<div class="modes"><button id="draw" class="chosen">{{Spline}} 记走位</button><button id="setup">{{Move}} 摆位</button><button id="buildSet">搭景</button></div>
+<span class="space"></span>
+<span class="quiet helper" id="hint">拖动角色，沿途留下走位线</span>
+<span class="space"></span>
+<button class="mini" id="undo" title="撤销">{{Undo2}}</button>
+<button class="mini" id="redo" title="重做" disabled>{{Redo2}}</button>
+<span class="divider"></span>
+<button class="outline" id="play">{{Play}} 回放本句</button>
+<button id="preview" title="跟词与连续预览">预览</button><button class="mini" id="stageOptions" title="舞台比例与显示" aria-label="舞台比例与显示">{{Settings2}}</button>
+<button class="mini" id="snapshot" title="导出本句走位图（PNG）" aria-label="导出本句走位图">{{ImageDown}}</button>
+<button class="mini" id="expand" title="放大舞台">{{Maximize}}</button>
+</div>
+<div class="stage">%floor%
+<aside id="notice" role="status" hidden></aside>
+<div id="emptyFloor" hidden><strong>先摆好这一场的开场位置</strong><p>从下方拖入角色或道具，再拖动调整。</p><button id="spread">{{Users}} 排开本场角色</button></div>
+<div class="legend" id="legend"><i class="hollow"></i>起点<i class="solid"></i>落点</div>
+<div id="objectTools" hidden></div>
+<div id="modeLabel" hidden></div>
+</div>
+<div id="transport" hidden>
+<button id="backCue">上句</button><button id="pauseCue">暂停</button><button id="forwardCue">下句</button>
+<span id="cueIndex"></span><input type="range" min="0" max="1000" id="progress" aria-label="片段进度">
+<select id="speed" aria-label="播放速度"></select><button id="cinema">全屏</button><button id="exitCue">结束</button></div>
+<div class="tray">
+<div class="roster"><button class="trayLabel" id="actorStyle" title="切换圈内全名或简称">角色<span></span></button><div class="tokens" id="actors"></div><button class="mini outline" id="actorAdd" title="添加角色">{{Plus}}</button>
+<span class="space"></span><button id="manage" class="quiet">{{Settings2}} 名单管理</button></div>
+<div class="roster"><button class="trayLabel" id="propNames">道具<span></span></button><div class="tokens" id="items"></div><button class="mini outline" id="propAdd" title="添加道具">{{Plus}}</button><button class="mini" id="findProp" title="查找道具">{{Search}}</button><span class="space"></span><button id="help" class="mini" title="排练操作指南">{{CircleHelp}}</button></div>
+<div class="roster"><button class="trayLabel" id="setNames">布景<span></span></button><div class="tokens" id="sets"></div><button id="setAdd" class="mini outline" title="添加布景">{{Plus}}</button><button id="recordSets" title="本句允许拖动布景，记录换景动作" hidden>记换景</button><button id="plans">方案</button><button id="reviewStage">场检</button></div>
+</div>
+<div class="note"><b>{{NotebookPen}} 本句场记</b><span class="divider"></span><button id="comment"></button><button id="flag" class="mini" title="标为待复排（M）">{{Flag}}</button><button id="edit" class="mini" title="编辑场记（N）">{{Pencil}}</button></div>
+</section>
+</main>
+<dialog id="modal"></dialog>
+<div id="drop" hidden>{{FileUp}} 松开导入台本或场记存档</div>
+<input id="scriptFile" type="file" accept=".docx,.txt" hidden>
+<input id="bookFile" type="file" accept=".json" hidden>
